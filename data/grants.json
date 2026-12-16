@@ -1,0 +1,5 @@
+[
+ {"user": "maya", "service": "github", "scopes": ["GET /repos/*", "POST /repos/*/issues", "DELETE /repos/*/branches/*"]},
+ {"user": "maya", "service": "stripe", "scopes": ["GET /charges*", "POST /refunds"], "max_amount": 50},
+ {"user": "omar", "service": "github", "scopes": ["GET /repos/*"], "expires_at": 1000}
+]
